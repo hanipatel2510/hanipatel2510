@@ -178,6 +178,7 @@ An interactive web dashboard for exploring the Titanic passenger dataset and sur
 <p align="center">⭐ <b>Always learning, always growing!</b> ⭐</p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=130&section=footer&text=Thanks%20for%20visiting!&fontSize=28&fontColor=ffffff&fontAlignY=70" width="100%" alt="Footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E1065,50:4C1D95,100:6D28D9&height=130&section=footer&text=Thanks%20for%20visiting!&fontSize=28&fontColor=ffffff&fontAlignY=70" width="100%" alt="Footer" />
 </p>
+
 
