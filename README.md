@@ -70,9 +70,7 @@ I enjoy exploring data, finding meaningful patterns and turning raw information 
 
 ## 🚀 Featured Projects
 
-> 👇 **Click on any project to see details**
-
-<details>
+<details open>
 <summary><h3>📊 Power BI — Accenture HR Dashboard</h3></summary>
 
 An interactive HR dashboard with Accenture-style branding that helps in understanding workforce data.
@@ -90,7 +88,7 @@ An interactive HR dashboard with Accenture-style branding that helps in understa
 
 </details>
 
-<details>
+<details open>
 <summary><h3>🐍 Python — Pandas Data Visualizer</h3></summary>
 
 A sales data analysis and visualization project built on a synthetic sales dataset.
@@ -106,7 +104,7 @@ A sales data analysis and visualization project built on a synthetic sales datas
 
 </details>
 
-<details>
+<details open>
 <summary><h3>🗄️ SQL — Smart Library Management System</h3></summary>
 
 A database project for managing library data using SQL.
@@ -117,7 +115,7 @@ A database project for managing library data using SQL.
 
 </details>
 
-<details>
+<details open>
 <summary><h3>📗 Excel — Data Analysis Final Project</h3></summary>
 
 An end-to-end data analysis project built in Microsoft Excel.
@@ -128,13 +126,21 @@ An end-to-end data analysis project built in Microsoft Excel.
 
 </details>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2E1065,50:4C1D95,100:6D28D9&height=2" width="100%" alt="" />
+<details open>
+<summary><h3>🚢 Streamlit — Titanic Survival Analysis</h3></summary>
 
-## 🌱 Currently Learning
+An interactive web dashboard for exploring the Titanic passenger dataset and survival data.
 
-- Building better interactive dashboards in Power BI
-- Business Intelligence and business performance analysis
-- Solving real-world business problems with data
+**Highlights**
+- Exploratory Data Analysis (EDA) on Titanic data
+- Displays dataset records in an interactive dashboard
+- Deployed online using Streamlit
+
+**Skills:** Python · Pandas · EDA · Streamlit
+
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://titanic-eda-survival-analysis-wqf2e9jbckrraekuibacin.streamlit.app)
+
+</details>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2E1065,50:4C1D95,100:6D28D9&height=2" width="100%" alt="" />
 
