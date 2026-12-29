@@ -13,7 +13,7 @@
   <a href="#-lets-connect"><img src="https://img.shields.io/badge/CONNECT-00C9A7?style=for-the-badge" alt="Connect" /></a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2E1065,50:4C1D95,100:6D28D9&height=2" width="100%" alt="" />
 
 ## 👩 About Me
 
@@ -26,7 +26,7 @@ I enjoy exploring data, finding meaningful patterns and turning raw information 
 - 📊 Interested in **Data Cleaning, Data Visualization and Business Insights**
 - 🎯 Goal: To become a skilled **Data Analyst**
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2E1065,50:4C1D95,100:6D28D9&height=2" width="100%" alt="" />
 
 ## 💻 Tech Stack & Tools
 
@@ -49,7 +49,7 @@ I enjoy exploring data, finding meaningful patterns and turning raw information 
 
 ---
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2E1065,50:4C1D95,100:6D28D9&height=2" width="100%" alt="" />
 
 ## 🛠️ What I Do
 
@@ -60,13 +60,13 @@ I enjoy exploring data, finding meaningful patterns and turning raw information 
 | 📗 **Excel** | Data cleaning, formulas, analysis and reporting |
 | 📊 **Power BI** | Interactive dashboards, KPI cards, slicers and page navigation |
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2E1065,50:4C1D95,100:6D28D9&height=2" width="100%" alt="" />
 
 ## 🔄 My Data Analysis Process
 
 **Understand the Problem ➜ Collect Data ➜ Clean Data ➜ Analyse ➜ Visualize ➜ Share Insights**
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2E1065,50:4C1D95,100:6D28D9&height=2" width="100%" alt="" />
 
 ## 🚀 Featured Projects
 
@@ -128,7 +128,7 @@ An end-to-end data analysis project built in Microsoft Excel.
 
 </details>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2E1065,50:4C1D95,100:6D28D9&height=2" width="100%" alt="" />
 
 ## 🌱 Currently Learning
 
@@ -136,7 +136,7 @@ An end-to-end data analysis project built in Microsoft Excel.
 - Business Intelligence and business performance analysis
 - Solving real-world business problems with data
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2E1065,50:4C1D95,100:6D28D9&height=2" width="100%" alt="" />
 
 ## 📈 My Interests
 
@@ -147,7 +147,7 @@ An end-to-end data analysis project built in Microsoft Excel.
 - 📊 Data Visualization
 - 💡 Insight-driven Decision Making
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2E1065,50:4C1D95,100:6D28D9&height=2" width="100%" alt="" />
 
 ## 📊 GitHub Statistics
 
@@ -159,7 +159,7 @@ An end-to-end data analysis project built in Microsoft Excel.
   <img src="https://streak-stats.demolab.com/?user=hanipatel2510&theme=radical" alt="GitHub Streak" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2E1065,50:4C1D95,100:6D28D9&height=2" width="100%" alt="" />
 
 ## 🤝 Let's Connect!
 
@@ -167,7 +167,7 @@ An end-to-end data analysis project built in Microsoft Excel.
 [![Email](https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hneepatel@gmail.com)
 [![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hanipatel2510)
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2E1065,50:4C1D95,100:6D28D9&height=2" width="100%" alt="" />
 
 <p align="center">⭐ <b>Always learning, always growing!</b> ⭐</p>
 
