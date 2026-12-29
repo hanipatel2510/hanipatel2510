@@ -170,7 +170,7 @@ An interactive web dashboard for exploring the Titanic passenger dataset and sur
 ## 🤝 Let's Connect!
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hanee-patel-3a5957362)
-[![Email](https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hneepatel@gmail.com)
+[![Email](https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=hneepatel@gmail.com)
 [![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hanipatel2510)
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2E1065,50:4C1D95,100:6D28D9&height=2" width="100%" alt="" />
