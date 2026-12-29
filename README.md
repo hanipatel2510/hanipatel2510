@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="#-about-me"><img src="https://img.shields.io/badge/ABOUT_ME-FF6B6B?style=for-the-badge" alt="About Me" /></a>
-  <a href="#-Tech Stack & Tools"><img src="https://img.shields.io/badge/Tech Stack & Tools-845EC2?style=for-the-badge" alt="Tech Stack & Tools" /></a>
+  <a href="#-tech-stack--tools"><img src="https://img.shields.io/badge/TECH_STACK-845EC2?style=for-the-badge" alt="Tech Stack" /></a>
   <a href="#-featured-projects"><img src="https://img.shields.io/badge/PROJECTS-0081CF?style=for-the-badge" alt="Projects" /></a>
   <a href="#-lets-connect"><img src="https://img.shields.io/badge/CONNECT-00C9A7?style=for-the-badge" alt="Connect" /></a>
 </p>
